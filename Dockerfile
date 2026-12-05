@@ -3,7 +3,7 @@
 # Base image pinned by tag AND by the digest of its multi-arch index, so a re-tagged
 # image can never slip in. Update both together (Dependabot proposes the bump):
 #   docker buildx imagetools inspect python:3.12.16-slim-trixie   # -> Digest: sha256:...
-FROM python:3.12.16-slim-trixie@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b
+FROM python:3.12.16-slim-trixie@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
 
 # CPU-only PyTorch, exact version, from the official CPU index (installed with --no-deps:
 # its pure-Python dependencies are already pinned and hashed in requirements.lock).
